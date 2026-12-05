@@ -64,7 +64,9 @@ Across the retained areas, 79.1% of Native American people counted and 58.4% of 
 
 ![Relationship between year-round beds per 100 people counted and the local unsheltered share](images/bed-supply.png)
 
-Each dot represents one service area. The rank correlation was about −0.92. The counts describe a single night, and bed inventory does not tell us how many beds were vacant or suitable for a given household. Seven of California's 44 areas counted only sheltered people and are excluded from both figures.
+**How to read the scatter plot.** Each dot is one California homelessness service area, also called a Continuum of Care. Moving right means more year-round beds per 100 people counted. Moving up means a larger percentage of people counted outside shelter. The downward pattern indicates that areas with more beds per 100 generally reported lower unsheltered shares (Spearman rank correlation: −0.92).
+
+**What the data can tell us.** The figures describe a single night. The bed inventory counts beds in the system, including occupied beds. It gives no measure of who could access a bed, and the observed association cannot establish what adding beds would cause. Seven of 44 areas counted only people in shelter. Both figures use the 37 areas that also counted people outside shelter.
 
 **My contribution.** I contributed the proposal and coordinated the original team project. This portfolio explains the team's sample definition and findings and provides a reproducible descriptive analysis. The project README credits the original statistical work.
 
@@ -77,5 +79,6 @@ Each dot represents one service area. The rank correlation was about −0.92. Th
 Parts of the content on this site were drafted with the assistance of an AI LLM, and are declared
 in the course forum. All content was reviewed and verified by the author, who is responsible for
 the final version.
+
 
 
