@@ -3,7 +3,7 @@
 ## About me
 
 I am a postgraduate student in the **MSc in Data Science** programme at the **University of
-Macau** (Hongkai Lin / 林鸿凯, student ID: mc642646). My interests lie in turning messy, real-world data into clear
+Macau** (Hongkai Lin / 林鸿凯). My interests lie in turning messy, real-world data into clear
 evidence: cleaning and reshaping raw records, exploring them from both a temporal and a spatial
 angle, and communicating what the data can - and cannot - support. This site is where I document
 that work as it develops.
@@ -54,10 +54,28 @@ activity itself.
 
 ---
 
+### Shelter status across California service areas
+
+**Question.** Among people counted on one night in 2024, how did the unsheltered share differ across groups? Did service areas with more beds per 100 counted people tend to have a lower unsheltered share?
+
+![Unsheltered percentage for seven groups in the 37 retained California service areas](images/group-rates.png)
+
+Across the retained areas, 79.1% of Native American people counted and 58.4% of Black people counted were unsheltered. Each bar uses the total for its own group. A larger group can consequently have a lower percentage but more people outside.
+
+![Relationship between year-round beds per 100 people counted and the local unsheltered share](images/bed-supply.png)
+
+Each dot represents one service area. The rank correlation was about −0.92. The counts describe a single night, and bed inventory does not tell us how many beds were vacant or suitable for a given household. Seven of California's 44 areas counted only sheltered people and are excluded from both figures.
+
+**My contribution.** I contributed the proposal and coordinated the original team project. This portfolio explains the team's sample definition and findings and provides a reproducible descriptive analysis. The project README credits the original statistical work.
+
+**Status.** The two descriptive analyses shown here are complete.
+
+[Explore the code, data sources and instructions on GitHub](https://github.com/hastur888/data-science-project/tree/main/california-shelter)
+
 ## Declaration of AI usage
 
 Parts of the content on this site were drafted with the assistance of an AI LLM, and are declared
 in the course forum. All content was reviewed and verified by the author, who is responsible for
 the final version.
 
-- Student ID: mc642646 — Hongkai Lin (林鸿凯)
+

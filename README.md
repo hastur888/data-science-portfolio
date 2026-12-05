@@ -37,4 +37,7 @@ uses `index.md` in the repository root as the website entry file.
 Parts of the content in this portfolio were drafted with the assistance of an AI LLM, as
 declared in the course forum. All content was reviewed and verified by the author.
 
-- Student ID: mc642646 — Hongkai Lin (林鸿凯)
+## CISC7204 semester project
+
+[California shelter-status analysis](https://github.com/hastur888/data-science-project/tree/main/california-shelter)
+
