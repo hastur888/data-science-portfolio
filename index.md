@@ -79,11 +79,17 @@ Across the retained areas, 79.1% of Native American people counted and 58.4% of 
 
 [Explore the code, data sources and instructions on GitHub](https://github.com/hastur888/data-science-project/tree/main/california-shelter)
 
+## Course assignments
+
+- [Assignment 01 · Housing price modelling](https://github.com/hastur888/data-science-project/tree/main/assignment-01) compares regression models and reports holdout scores.
+- [Assignment 02 · Automobile sales dashboard](https://github.com/hastur888/data-science-project/tree/main/assignment-02) shows the recession and yearly report views and a reproducible descriptive comparison.
+ 
 ## Declaration of AI usage
 
 Parts of the content on this site were drafted with the assistance of an AI LLM, and are declared
 in the course forum. All content was reviewed and verified by the author, who is responsible for
 the final version.
+
 
 
 
