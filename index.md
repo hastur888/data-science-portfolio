@@ -56,6 +56,11 @@ activity itself.
 
 ### Shelter status across California service areas
 
+In plain language, this project asks who was counted outside shelter on a single night in California in 2024 and how the unsheltered share varied across local service areas. Among the 37 areas included, the share was 79.1% for Native American people counted and 58.4% for Black people counted. Areas with more listed beds per 100 people generally had a lower unsheltered share.
+
+The workbooks report the number of people counted and the number of beds listed. They do not tell us which beds were vacant, who needed a particular type of bed, or whether a placement was offered. A count from one night cannot establish a supply-demand mismatch or evaluate how well a shelter policy was implemented.
+
+
 **Question.** Among people counted on one night in 2024, how did the unsheltered share differ across groups? Did service areas with more beds per 100 counted people tend to have a lower unsheltered share?
 
 ![Unsheltered percentage for seven groups in the 37 retained California service areas](images/group-rates.png)
@@ -79,6 +84,7 @@ Across the retained areas, 79.1% of Native American people counted and 58.4% of 
 Parts of the content on this site were drafted with the assistance of an AI LLM, and are declared
 in the course forum. All content was reviewed and verified by the author, who is responsible for
 the final version.
+
 
 
 
